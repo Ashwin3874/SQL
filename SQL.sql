@@ -37,6 +37,63 @@ select * from customers where country = "USA" or creditlimit > 100000;
 use classicmodels;
 select * from customers where country = "USA" and creditlimit > 100000;
 select * from customers where country = "USA" and creditlimit > 200000;
+use classicmodels;
+-- 26 march 2026 --
+-- update query
+-- delete
+-- like
+-- top
+-- order by
+use Ashwinsql;
+show tables;
+create table employee( id int,name varchar(100),mobile varchar(100),city varchar(100),height float);
+insert into employee(id,name,mobile,city, height)
+values(101,"Ashwin",0902383984,"nallasopara", 3.56);
+insert into employee(id,name,mobile,city, height)
+values(102,"raj",093345454,"virar", 3.6);
+insert into employee(id,name,mobile,city, height)
+values(103,"afuu",056886384,"vasai", 5.56);
+insert into employee(id,name,mobile,city, height)
+values(104,"Aalam",023854,"bhayander", 8.56);
+insert into employee(id,name,mobile,city, height)
+values(105,"Ashish",02356884,"dadar", 9.56);
+select*from employee;
+update employee
+set height=6.11
+where name=Aalam;
+truncate employee;
+use Ashwinsql;
+select * from employee;
+truncate employee;
+insert into employee(id,name,mobile,city, height)
+values(101,"Ashwin",0902383984,"nallasopara", 3.56);
+insert into employee(id,name,mobile,city, height)
+values(102,"raj",093345454,"virar", 3.6);
+insert into employee(id,name,mobile,city, height)
+values(103,"afuu",056886384,"vasai", 5.56);
+insert into employee(id,name,mobile,city, height)
+values(104,"Aalam",023854,"bhayander", 8.56);
+insert into employee(id,name,mobile,city, height)
+values(105,"Ashish",02356884,"dadar", 9.56);
+select *from employee;
+update employee
+set height=6.0
+where id = 104;
+-- 28 march 2026
+-- group by
+-- distinct keyword
+show databases;
+use classicmodels;
+select* from customers;
+-- group by 
+select country , count(country) as count_country
+from customers group by country;
+-- distinct keyword 
+select distinct country from customers;
+select distinct city from customers;
+
+
+
 
 
 
